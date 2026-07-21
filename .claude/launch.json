@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "poorleno-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8378", "-d", "/Users/zachhale/code/poorleno.com"],
+      "port": 8378
+    }
+  ]
+}

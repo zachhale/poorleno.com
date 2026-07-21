@@ -1,0 +1,121 @@
+/*
+ * Reconstruction (2026)
+ * ---------------------------------------------------------------------------
+ * The 2007 version of this theme's stylesheet was never captured by the
+ * Wayback Machine. The only archived style.css (loaded above this file) is from
+ * 2006 and targets an earlier layout (a centered #box container, .tracks
+ * tables) that predates the 2007 markup actually served on these pages
+ * (#wrap > #header + #content > #main + #side, .playlist tables).
+ *
+ * These rules restore the layout the 2007 theme clearly intended: a centered
+ * fixed-width column with a header bar, a white content column, and a tan
+ * sidebar. Widths are derived from the archived elements themselves
+ * (#main 480 + 20 padding = 500; #side 180 + 20 padding = 200; column = 700)
+ * and all colors are the theme's own. The archived style.css is left unchanged.
+ */
+
+#wrap {
+	width: 702px;
+	box-sizing: border-box;
+	margin: 20px auto;
+	border: 1px solid #58482a;
+	background: #78684A;
+	text-align: left;
+}
+
+/* Header: a full-width bar at the top of the column, in normal flow
+   (the archived CSS absolutely-positions it at a narrower 500px width). */
+#header {
+	position: static;
+	width: 100%;
+	height: auto;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 12px 15px;
+}
+
+#header .pagetitle {
+	margin: 0;
+	font-size: 14px;
+}
+
+/* Content row: contains the two floated columns. */
+#content {
+	width: 100%;
+	box-sizing: border-box;
+	overflow: auto;
+}
+
+/* Main column no longer needs to reserve space for an absolute header. */
+#main {
+	padding-top: 12px;
+}
+
+/* The markup's separator rules aren't needed in the boxed layout. */
+#wrap > hr,
+#content > hr {
+	display: none;
+}
+
+#footer {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 8px 15px;
+}
+
+/* Content + header links: the archived rule that colored these
+ * (#box a { color: #1A466A }) never matched the 2007 #content/#header markup,
+ * so every content link fell back to the browser-default blue. Restore the
+ * theme's own link color. The sidebar (#side) keeps its colors from style.css. */
+#header a, #header a:link, #header a:visited, #header a:hover, #header a:active,
+#main a, #main a:link, #main a:visited, #main a:hover, #main a:active {
+	color: #1A466A;
+}
+
+/* Plain sidebar links (intro text, "More ..." links) had the same problem: the
+ * archived CSS only colored the tan archive/mixtape boxes (#side ul li ul li a,
+ * brown), leaving the rest default blue. Keep this selector low-specificity
+ * (no :link/:hover pseudo-classes — those would count as a class and outrank
+ * the brown rule's five element selectors) so the boxes stay brown and only
+ * the otherwise-unstyled plain links pick up the theme color. */
+#side a, #side a:visited {
+	color: #1A466A;
+}
+
+/* Sidebar archive/mixtape items are "<a>title</a><br>date" inside a tan <li>.
+ * The archived CSS sets the <a> to display:block, so the block already breaks
+ * the line and the trailing <br> adds a redundant empty line between each title
+ * and its date. Drop the break and give each item consistent padding so the
+ * title and date read as one grouped entry. */
+#side ul li ul li {
+	padding: 4px 7px 5px 7px;
+}
+#side ul li ul li a {
+	padding: 0;
+	margin-bottom: 1px;
+}
+#side ul li ul li br {
+	display: none;
+}
+
+/* 2007 playlist tables (archived CSS only styled the earlier .tracks class). */
+table.playlist {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 10px 0;
+}
+table.playlist th,
+table.playlist td {
+	padding: 2px 6px;
+	border-bottom: 1px solid #ddd;
+	text-align: left;
+	vertical-align: top;
+}
+table.playlist tr.head th {
+	font-weight: bold;
+	border-bottom: 1px solid #999;
+}
+table.playlist td.note {
+	color: #888;
+	font-style: italic;
+}

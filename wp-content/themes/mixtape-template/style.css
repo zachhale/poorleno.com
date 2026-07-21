@@ -1,0 +1,173 @@
+/* 
+Theme Name: mixtape single setup 
+Description: a theme setup to display mixtapes as single pages
+Version: 0.3 
+Author: Zach Hale 
+Author URI: http://zachhale.com/ 
+*/ 
+body{ 
+	background: #78684A; 
+	margin: 10px auto 0 auto; 
+	text-align: center; 
+	font-family: 'Lucida Grande', Verdana, Arial, Sans-Serif; 
+	color: #000; 
+	font-size: 12px; 
+} 
+#header {
+	background-color: #807259;
+	width: 500px;
+	height: 50px;
+	position: absolute;
+	top: 11px;
+	left: 50%;
+	text-align: left;
+	margin: 0 0 0 -250px;
+	border-bottom: 1px solid #58482a;
+z-index: 100;
+}
+#box { 
+	background-color: #78684A; 
+	margin: 0 auto 0 auto; 
+	text-align: left; 
+	width: 500px; 
+	overflow: auto;
+	border: 1px solid #58482a;
+} 
+#main {
+	width: 480px;
+	padding: 51px 10px 10px 10px;
+	float: left;
+	text-align: left;
+	background: #fff;
+}
+#side {
+	background-color: #CCB78F;
+	width: 180px;
+	float: right;
+	padding: 0 10px 10px 10px;
+}
+#box a, #box a:hover, #box a:active, #box a:visited { 
+	color: #1A466A; 
+}
+
+
+h1, h1 a, h1 a:hover, h1 a:visited, h1 a:active { 
+	border: 0;
+	margin: 0;
+	padding: 0;
+} 
+h2, h2 a:link, h2 a:hover, h2 a:visited, h2 a:active { 
+	font-size: 14px; 
+	color: #A80202; 
+} 
+
+#main h2 {
+	padding: 0;
+	margin: 0;
+}
+
+#main h2 a, #main h2 a:hover, #main h2 a:active, #main h2 a:visited {
+	color: #1a466a;
+	text-decoration: none;
+	font-size: 20px;
+	line-height: 20px;
+	width: 480px;
+	margin: 0 0 5px 0;
+	padding: 10px 0 5px 0;
+	border-bottom: 1px solid #abb9ce;
+	display: block;
+}
+
+small {
+	float: right;
+	margin-top: -23px;
+}
+.entry, .entry ol, .entry li { 
+	color: #001B36; 
+} 
+#mixnav {  
+	height: 26px; 
+	width: 480px; 
+	clear: both; 
+} 
+.mixnavleft { 
+	text-align: center; 
+	padding: 5px; 
+	color: #001B36; 
+	background-color: #BBC9DE; 
+	width: 223px; 
+	float: left; 
+	font-size: 12px;
+	border: 1px solid #9ba9be;
+} 
+.mixnavright { 
+	text-align: center; 
+	padding: 5px; 
+	color: #001B36; 
+	background-color: #BBC9DE; 
+	width: 223px; 
+	float: right; 
+	font-size: 12px;
+	border: 1px solid #9ba9be;
+}
+#footer {
+	color: #ddd;
+	clear: both;
+	width: 500px;
+	margin: 0 auto 0 auto;
+	text-align: center;
+	font-size: 12px;
+}
+
+#footer a, #footer a:hover, #footer a:active, #footer a:visited { 
+	color: #ddd; 
+}  
+img {
+	border: 0;
+}
+
+#side ul, #side li {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+#side ul li h2, #side ul li h2 a:link, #side ul li h2 a:hover, #side ul li h2 a:active, #side ul li h2 a:visited {
+	color: #A80202;
+	text-decoration: none;
+	padding: 0;
+	margin: 10px 0 5px 0;
+}
+
+#side ul li { 
+	padding: 0; margin: 0; width: 180px; font-family: 'Lucida Grande', Verdana, Arial, Sans-Serif; }
+#side ul li ul, #side ul li ul li{ 
+	margin: 0; padding: 0;}
+#side ul li ul li{ 
+	background-color: #E6DDCF; border-top: 1px solid #a15426; font-size: 11px;}
+#side ul li h2 a { 
+	font-size: 12px; 
+}
+#side ul li ul li a, #side ul li ul li a:active, #side ul li ul li a:visited { 
+	text-decoration: none; color: #a15426; display: block; padding: 3px; }
+#side ul li ul li a:hover{ 
+	text-decoration: none; background-color: #f7eedf; color: #a15426; }
+.delicious-posts .delicious-extended {
+	padding: 0 3px 3px 3px;
+}
+.single .post {
+padding-bottom: 10px;
+border-bottom: 1px solid #ccc;
+margin-bottom: 10px;
+}
+.tracks {
+padding: 0;
+margin: 0;
+}
+.tracks td {
+padding: 2px;
+border-bottom: 1px solid #ddd;
+}
+tr.trackshead td {
+font-weight: bold;
+}
